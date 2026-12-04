@@ -233,9 +233,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [x] C++ weiter gemacht 
+  - [x] Characters
+  - [x] Wiederhol Übungen 
 
 
 #### Tagesreflexion
@@ -246,7 +246,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich an C++ gearbeitet und mich ein bisschen mit den Character befasst. Aber ich habe festgestellt, dass ich mir die Sachen nicht merken kann, wenn ich sie nur lese und einmal ausprobiere. Also habe ich versucht, alles, was ich noch wusste, zu wiederholen und dann auch auszuprobieren. 
 
 
 <!--
