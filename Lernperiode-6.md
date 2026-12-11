@@ -264,9 +264,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [X] Es erstellt eine Liste mit Links zum Download
+- [X] Loading bar 
+- [ ] exe file 
 
 
 #### Tagesreflexion
@@ -277,7 +277,9 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich nicht an C++ weitergearbeitet, sondern wieder an meinem Moodle-Downloader. Ich wollte ein paar neue Dinge hinzufügen, zum Beispiel eine Loading-Bar. Dafür musste ich andere Dinge umsetzen, damit das Programm weiß, wie viele Daten es herunterladen muss. Außerdem wollte ich es anderen erleichtern, mein Programm zu benutzen. Dazu möchte ich auf Github ein Release (eine exe-Datei) bereitstellen, mit der sich der Script ohne große Probleme ausführen lässt. 
+
+Für das nächste Mal möchte ich sichergehen, dass die EXE-Datei funktioniert und auch, dass die GUI besser wird. Dafür muss ich mir noch überlegen, wie genau ich das mache.
 
 
 <!--
