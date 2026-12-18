@@ -297,9 +297,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [x] exe file 
+- [x] exe file auch auf GitHub 
+- [ ] Neue UI
 
 
 #### Tagesreflexion
@@ -310,7 +310,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
+Heute habe ich weiter an meinem Moodle-Downloader gearbeitet. Ich habe es geschafft, dass es eine exe-Datei gibt, mit der man es viel einfacher und schneller verwenden kann. Da mich die UI noch stört, habe ich heute daran gearbeitet und mit einem Tool namens „Customtkinter” gearbeitet. Damit habe ich viel mehr Möglichkeiten, wie ich die UI gestalten will und wie sie aussehen soll. Ich bin aber noch nicht fertig mit der UI. Für die UI muss ich noch ein paar andere Sachen machen, damit sie einfach zu benutzen ist. Beispielsweise muss man nicht mehr die ID, sondern den Namen des Moduls eingeben können. Auch wenn mehrere Module dort sind, muss man das richtige auswählen können. 
 
 
 <!--
@@ -326,4 +326,8 @@ Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
-...Ihr Text...
+Ich würde sagen, dass ich das Ziel nicht perfekt getroffen habe, aber ich habe daran gearbeitet. Ich habe auch andere Dinge wieder aufgenommen, wie beispielsweise das Nachschauen in C++, und habe auch an meinem Moodle-Downloader weitergearbeitet, damit er endlich fertig ist und andere ihn nutzen können. 
+
+Aus dieser Lernperiode konnte ich sicher einige Dinge in C++ lernen, aber auch viel in Python und Java, weil ich dort mehr Zeit investiert habe. Bei Java war das eher wie eine kleine Wiederholung, also habe ich neue Sachen gelernt und bei Python habe ich gelernt, wie Python funktioniert. 
+
+Für die nächste Lernperiode möchte ich als Erstes den Moodle-Downloader fertigstellen, sodass ich zufrieden bin und er einfach zu benutzen ist. Danach habe ich bis jetzt noch keinen Plan. 
